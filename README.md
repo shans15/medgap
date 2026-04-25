@@ -49,8 +49,7 @@ Score thresholds: **High** > 0.65 · **Medium** 0.35–0.65 · **Low** < 0.35
 > Black patients discontinue at 13.3% vs 10.9% for White patients.
 > Only 34% of fill events in training data came from insured patients.
 
-**Demo walkthrough:**
-[Watch dashboard demo](docs/screenshots/medgap_dashboard_clnician.mov)
+![Dashboard Demo](docs/screenshots/megap_demo_gif.gif)
 
 ---
 
