@@ -37,7 +37,7 @@ Score thresholds: **High** > 0.65 · **Medium** 0.35–0.65 · **Low** < 0.35
 
 ## Prescriber Dashboard
 
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](docs/screenshots/medication_cohort.png)
 
 - Patient panel with dual risk scores across full panel
 - Filter by risk level, medication class, insurance type
@@ -49,14 +49,29 @@ Score thresholds: **High** > 0.65 · **Medium** 0.35–0.65 · **Low** < 0.35
 > Black patients discontinue at 13.3% vs 10.9% for White patients.
 > Only 34% of fill events in training data came from insured patients.
 
+**Demo walkthrough:**
+[Watch dashboard demo](docs/screenshots/medgap_dashboard_clnician.mov)
+
 ---
 
 ## SHAP — Global Feature Impact
 
-![SHAP](docs/screenshots/shap.png)
+![SHAP Feature Importance](docs/screenshots/shap_medgap.png)
 
 `total_fills` and `era_duration_days` are the dominant drivers of discontinuation risk.
 `prior_ER_12mo` is the top crisis predictor.
+
+---
+
+## Discontinuation vs Crisis Risk
+
+![Discontinuation vs Crisis](docs/screenshots/discontinuation_vs_crsis.png)
+
+---
+
+## Discontinuation by Age
+
+![Discontinuation by Age](docs/screenshots/discontinuaton_age.png)
 
 ---
 
@@ -101,11 +116,12 @@ medication-gap-tool/
 ├── docs/
 │   ├── DATA.md
 │   ├── MODELS.md
-│   ├── slides.pdf
 │   └── screenshots/
-│       ├── dashboard.png
-│       ├── shap.png
-│       └── roc-curves.png
+│       ├── medication_cohort.png
+│       ├── shap_medgap.png
+│       ├── discontinuation_vs_crsis.png
+│       ├── discontinuaton_age.png
+│       └── medgap_dashboard_clnician.mov
 └── src/
     ├── main.jsx
     ├── App.jsx                     # Top nav + page routing
@@ -133,20 +149,9 @@ The model surfaces systemic disparities as actionable signals:
 
 ---
 
-## Slides
-
-[View full presentation →](docs/slides.pdf)
-
----
-
 ## Team
 
-| Name | Role |
-|------|------|
-| Sarthak Hans | Frontend (React/Vite dashboard), presentation |
-| Adriel Marie Abad | ML modeling |
-| Nikki Leali | ML modeling |
-| Joanna Lundy | Data engineering |
+Sarthak Hans · Adriel Marie Abad · Nikki Leali · Joanna Lundy
 
 *Florida Atlantic University — MS AI Program*
 
